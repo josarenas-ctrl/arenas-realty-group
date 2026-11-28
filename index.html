@@ -207,9 +207,11 @@
   }
   .prop-card:hover{ transform: translateY(-3px); box-shadow: 0 10px 24px rgba(11,42,74,0.12); }
   .prop-card{ position: relative; }
-  .prop-card .cintillo{ position:absolute; top:14px; left:14px; z-index:3; padding:5px 12px; font-size:0.72rem; font-weight:700; letter-spacing:0.12em; text-transform:uppercase; color:#e0b04a; background:#0b2a4a; border-radius:999px; box-shadow:0 2px 8px rgba(0,0,0,0.3); pointer-events:none; }
-  .prop-card .cintillo-reservada{ background:#c9820a; color:#fff; }
-  .prop-card .cintillo-alquilada{ background:#55677a; color:#fff; }
+  .prop-card .cintillo{ position:absolute; top:0; right:0; width:130px; height:130px; overflow:hidden; z-index:3; font-size:0; pointer-events:none; }
+  .prop-card .cintillo::before{ position:absolute; top:20px; right:-48px; width:160px; height:26px; line-height:24px; box-sizing:border-box; text-align:center; transform:rotate(45deg); font-size:0.66rem; font-weight:700; letter-spacing:0.12em; text-transform:uppercase; color:#fff; background:#a8262c; border-top:1px solid rgba(255,255,255,0.6); border-bottom:1px solid rgba(255,255,255,0.6); }
+  .prop-card .cintillo-vendida::before{ content:"Vendida"; }
+  .prop-card .cintillo-reservada::before{ content:"Reservada"; background:#c9820a; color:#0b2a4a; }
+  .prop-card .cintillo-alquilada::before{ content:"Alquilada"; background:#55677a; }
   .prop-card:has(.cintillo-vendida) .thumb{ filter:saturate(0.55) brightness(0.92); }
 .prop-card .thumb-wrap{
     position: relative; width:100%; aspect-ratio: 4/3; overflow:hidden; background: var(--sand);
