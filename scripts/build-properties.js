@@ -328,7 +328,7 @@ ${LIGHTBOX_CSS}
   </script>
 </div></main>
 ${LIGHTBOX_JS}
-</body>
+<script src="/navidad.js" defer></script></body>
 </html>`;
 }
 
@@ -423,7 +423,7 @@ ${LIGHTBOX_CSS}
   ${videoHTML(d.video_url)}
 </div></main>
 ${LIGHTBOX_JS}
-</body>
+<script src="/navidad.js" defer></script></body>
 </html>`;
 }
 
