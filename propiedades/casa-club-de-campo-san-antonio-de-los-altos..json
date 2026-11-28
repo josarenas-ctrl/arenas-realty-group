@@ -1,4 +1,5 @@
 {
+  "estado": "activa",
   "titulo": "Casa Club de Campo San Antonio de los Altos.",
   "operacion": "Venta",
   "tipo": "Casa",
@@ -37,6 +38,5 @@
   "video_url": "",
   "asesor": "José A Arenas D",
   "whatsapp_asesor": "+584149218120",
-  "publicada": true,
-  "estado": "reservada"
+  "publicada": true
 }
