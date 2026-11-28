@@ -51,6 +51,9 @@
     display:flex; align-items:center; gap:10px;
   }
   .brand img{ height: 96px; width: auto; display:block; }
+  .brand{ position:relative; }
+  body.navidad .brand::after{ content:""; position:absolute; top:-8px; left:48px; width:46px; height:40px; transform:rotate(12deg); pointer-events:none; background:url("data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 60 50'><path d='M6 40 Q10 8 40 6 Q34 18 52 34 Z' fill='%23c8102e'/><rect x='4' y='34' width='52' height='10' rx='5' fill='%23fff'/><circle cx='42' cy='6' r='6' fill='%23fff'/></svg>") no-repeat center/contain; }
+  @media (max-width: 760px){ body.navidad .brand::after{ top:-4px; left:26px; width:25px; height:22px; } }
   nav ul{ display:flex; gap: 32px; list-style:none; }
   nav ul li a{ font-size: 0.92rem; color: var(--clay-soft); }
   nav ul li a:hover{ color: var(--terracotta); }
@@ -1566,6 +1569,10 @@
     }
   }
 })();
+</script>
+<script>
+/* Modo Navidad: 28-nov-2026 00:00 a 7-ene-2027 00:00, hora de Caracas */
+(function(){var a=new Date("2026-11-28T00:00:00-04:00"),b=new Date("2027-01-07T00:00:00-04:00"),n=new Date();if(n>=a&&n<b)document.body.classList.add("navidad");})();
 </script>
 </body>
 </html>
