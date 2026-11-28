@@ -1,4 +1,5 @@
 {
+  "estado": "activa",
   "titulo": "Casa Sector Merida",
   "operacion": "Venta",
   "tipo": "Casa",
@@ -44,6 +45,5 @@
   "video_url": "",
   "asesor": "Jose A. Arenas D.",
   "whatsapp_asesor": "+584149218120",
-  "publicada": true,
-  "estado": "alquilada"
+  "publicada": true
 }
