@@ -3,7 +3,7 @@
   "portal": "bienesonline",
   "operacion": "alquiler",
   "url_busqueda": "https://bienesonline.ai/es/search-properties?country=Venezuela&search=propiedades+en+alquiler+distrito+capital",
-  "scrapeado_en": "2026-11-29T06:32:24.160Z",
+  "scrapeado_en": "2026-11-29T20:11:01.691Z",
   "total": 100,
   "anuncios": [
     {
