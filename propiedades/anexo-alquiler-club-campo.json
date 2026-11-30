@@ -1,5 +1,6 @@
 {
-  "titulo": "Anexo Alquiler Urb. Club de Campo, San Antonio de los Altos",
+  "estado": "activa",
+  "titulo": "Anexo Alquiler Urb. Club de Campo, San Antonio de los Altos.",
   "operacion": "Alquiler",
   "tipo": "Casa",
   "precio": "400",
