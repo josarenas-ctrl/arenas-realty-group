@@ -191,6 +191,40 @@
 </div>
 
 <script>
+  window.__fotosSel = new Set();
+  window.__marcarFoto = function(id, on){ if(on){ __fotosSel.add(id); } else { __fotosSel.delete(id); } __barraFotos(); };
+  window.__barraFotos = function(){
+    var b = document.getElementById("barra-fotos");
+    if(!b){
+      b = document.createElement("div"); b.id = "barra-fotos";
+      b.style.cssText = "position:fixed;left:0;right:0;bottom:0;background:#fff;border-top:2px solid #1e3a5f;padding:12px 20px;gap:16px;align-items:center;z-index:50;box-shadow:0 -2px 8px rgba(0,0,0,.15)";
+      document.body.appendChild(b);
+    }
+    var n = __fotosSel.size;
+    b.style.display = n ? "flex" : "none";
+    b.innerHTML = "<b>" + n + (n == 1 ? " marcado" : " marcados") + "</b>" +
+      "<a href=\"http://localhost:8765/bajar?ids=" + encodeURIComponent(Array.from(__fotosSel).join(",")) + "\" target=\"_blank\" rel=\"noopener\" style=\"background:#1e3a5f;color:#fff;padding:10px 18px;border-radius:6px;text-decoration:none\">Bajar fotos</a>" +
+      "<span style=\"font-size:13px;color:#556\">Abre antes el icono ARI Fotos en tu PC</span>";
+  };
+  window.__bajarFotos = function(url){
+    fetch(url, {mode: "no-cors"}).then(function(){
+      __fotosSel.clear();
+      document.querySelectorAll('input[onchange^="__marcarFoto"]').forEach(function(c){ c.checked = false; });
+      var b = document.getElementById("barra-fotos");
+      b.innerHTML = "<b>Enviado. Las fotos quedan en el Escritorio, carpeta fotos-ari</b>";
+      setTimeout(__barraFotos, 6000);
+    }).catch(function(){
+      var b = document.getElementById("barra-fotos");
+      b.innerHTML = "<b>No pude hablar con ARI Fotos. ¿Está encendida la PC y el programa abierto?</b>";
+      setTimeout(__barraFotos, 8000);
+    });
+  };
+  document.addEventListener("click", function(e){
+    var a = e.target.closest && e.target.closest("#barra-fotos a");
+    if(!a) return;
+    e.preventDefault();
+    __bajarFotos(a.href);
+  });
   const RUTA_DATOS = "../data/ultimo-analisis.json?v=" + Date.now();
   let fichasOriginal = [];
   let filtroSemaforo = "todos";
@@ -418,7 +452,7 @@
           ${condicionTag}
         </div>
         <h3>${f.titulo}</h3>
-        ${(() => { const m = (f.enlace_principal || "").match(/MLV-?(\d+)/); return m ? `<span class="dup" style="display:block">ID: <b style="user-select:all">MLV-${m[1]}</b></span>` : ""; })()}
+        ${(() => { const m = (f.enlace_principal || "").match(/MLV-?(\d+)/); return m ? `<span class="dup" style="display:block"><label style="cursor:pointer"><input type="checkbox" ${__fotosSel.has("MLV-" + m[1]) ? "checked" : ""} onchange="__marcarFoto('MLV-${m[1]}', this.checked)"> Pasar a fotos</label> · ID: <b style="user-select:all">MLV-${m[1]}</b></span>` : ""; })()}
         <div class="precio">${formatoUSD(extraerPrecioNumerico(f))}</div>
         <div class="detalle">${specs || "Sin specs detalladas"} · ${[extraerZona(f), extraerEstado(f)].filter(Boolean).join(", ") || f.ubicacion || ""}</div>
         ${m2linea}
