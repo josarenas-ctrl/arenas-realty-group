@@ -42,7 +42,7 @@ collections:
       - label: "Tipo de propiedad"
         name: "tipo"
         widget: "select"
-        options: ["Casa", "Apartamento", "Local", "Terreno"]
+        options: ["Casa", "Quinta", "Townhouse", "Apartamento", "Penthouse", "Anexo", "Local", "Oficina", "Galpón", "Edificio", "Terreno", "Finca"]
       - { label: "Precio", name: "precio", widget: "string" }
       - { label: "Ubicación", name: "ubicacion", widget: "string" }
       - { label: "Link de Google Maps", name: "mapa_url", widget: "string", required: false, hint: "Abre Google Maps, busca la propiedad, dale 'Compartir' y pega el link aquí." }
