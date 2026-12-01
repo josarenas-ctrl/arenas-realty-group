@@ -203,8 +203,8 @@
     var n = __fotosSel.size;
     b.style.display = n ? "flex" : "none";
     b.innerHTML = "<b>" + n + (n == 1 ? " marcado" : " marcados") + "</b>" +
-      "<a href=\"http://localhost:8765/bajar?ids=" + encodeURIComponent(Array.from(__fotosSel).join(",")) + "\" target=\"_blank\" rel=\"noopener\" style=\"background:#1e3a5f;color:#fff;padding:10px 18px;border-radius:6px;text-decoration:none\">Bajar fotos</a>" +
-      "<span style=\"font-size:13px;color:#556\">Abre antes el icono ARI Fotos en tu PC</span>";
+      "<a href=\"http://100.82.110.27:8770/pedir?ids=" + encodeURIComponent(Array.from(__fotosSel).join(",")) + "\" target=\"_blank\" rel=\"noopener\" style=\"background:#1e3a5f;color:#fff;padding:10px 18px;border-radius:6px;text-decoration:none\">Bajar fotos</a>" +
+      "<span style=\"font-size:13px;color:#556\">Con Tailscale encendido</span>";
   };
   window.__bajarFotos = function(url){
     fetch(url, {mode: "no-cors"}).then(function(){
@@ -222,8 +222,6 @@
   document.addEventListener("click", function(e){
     var a = e.target.closest && e.target.closest("#barra-fotos a");
     if(!a) return;
-    e.preventDefault();
-    __bajarFotos(a.href);
   });
   const RUTA_DATOS = "../data/ultimo-analisis.json?v=" + Date.now();
   let fichasOriginal = [];
