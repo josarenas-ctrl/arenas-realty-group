@@ -418,6 +418,7 @@
           ${condicionTag}
         </div>
         <h3>${f.titulo}</h3>
+        ${(() => { const m = (f.enlace_principal || "").match(/MLV-?(\d+)/); return m ? `<span class="dup" style="display:block">ID: <b style="user-select:all">MLV-${m[1]}</b></span>` : ""; })()}
         <div class="precio">${formatoUSD(extraerPrecioNumerico(f))}</div>
         <div class="detalle">${specs || "Sin specs detalladas"} · ${[extraerZona(f), extraerEstado(f)].filter(Boolean).join(", ") || f.ubicacion || ""}</div>
         ${m2linea}
