@@ -135,6 +135,10 @@ compuerta() {
     prev="${prev:-0}"
 
     log "Compuerta: fichas=$total sin_titulo=$sin_t sin_ubicacion=$sin_u m2_estimado=$est anterior=$prev"
+    local bytes; bytes=$(stat -c%s "$f")
+    if [ "$bytes" -gt "${ARI_MAX_BYTES:-20000000}" ]; then
+        log "Compuerta: ultimo-analisis.json pesa $bytes bytes (maximo ${ARI_MAX_BYTES:-20000000}); el limite de Pages es 25 MiB por archivo"; ok=1
+    fi
 
     if [ "$total" -lt "$MIN_FICHAS" ]; then
         log "Compuerta: muy pocas fichas ($total < $MIN_FICHAS)"; ok=1

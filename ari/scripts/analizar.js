@@ -809,10 +809,8 @@ async function main() {
         [...promedioPorGrupo.entries()].map(([clave, valor]) => [clave.replace("||", " / "), Math.round(valor)])
       ),
       resumen: conteo,
-      fichas: fichasAnalizadas,
-    },
-    null,
-    2
+      fichas: fichasAnalizadas.map(({ todos_los_anuncios, ...resto }) => resto),
+    }
   );
 
   fs.writeFileSync(rutaSalida, cuerpo, "utf-8");
