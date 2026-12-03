@@ -9,3 +9,6 @@ _trash/
 ARENAs-TOKENS-INVENTARIO.md
 cf-token.txt
 GHT General Github.txt
+
+# fichas-maestras: las genera dedupe.js en el Hub (~19 MB; limite de Pages 25 MiB por archivo)
+ari/data/fichas-maestras-*.json

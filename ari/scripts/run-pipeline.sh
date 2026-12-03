@@ -182,7 +182,7 @@ log "✅ Compuerta de calidad superada"
 cd "$REPO_DIR"
 git add ari/data/ultimo-analisis.json
 git add ari/data/zona-ia-cache.json 2>/dev/null || true
-git add ari/data/analisis-*.json ari/data/fichas-maestras-*.json 2>/dev/null || true
+git add ari/data/analisis-*.json 2>/dev/null || true
 
 if git diff --cached --quiet; then
     GENERANDO=0
