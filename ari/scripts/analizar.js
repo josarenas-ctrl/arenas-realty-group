@@ -521,10 +521,19 @@ async function main() {
   // scrapers pueden traer propiedades de otros estados (Bienes Online no
   // filtra bien su buscador), así que aquí se descartan antes de calcular
   // promedios o de mostrarlas.
+  // Dar de baja anuncios finalizados (validador). Se apaga con ARI_SIN_FILTRO=1.
+  let _estadosML = {};
+  if (!process.env.ARI_SIN_FILTRO) {
+    try { _estadosML = JSON.parse(fs.readFileSync(process.env.ARI_ESTADOS || "/root/recibido-ml/estados-ml.json", "utf8")); }
+    catch (e) { console.log("  sin filtro de finalizadas (" + e.code + ")"); }
+  }
+  const _esFinalizada = (f) => { const e = _estadosML[f.enlace_principal]; return !!(e && e.estado === "finalizado"); };
   const fichas = fichasTodas.filter((ficha) => {
+    if (_esFinalizada(ficha)) return false;
     const estado = extraerEstado(ficha.ubicacion);
     return ESTADOS_PERMITIDOS.includes(estado);
   });
+  console.log(`  finalizadas dadas de baja: ${fichasTodas.filter(_esFinalizada).length}`);
   const descartadas = fichasTodas.length - fichas.length;
   console.log(`  ${fichasTodas.length} fichas totales → ${fichas.length} en estados permitidos (${descartadas} descartadas)`);
 
