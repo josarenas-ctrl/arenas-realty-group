@@ -1,8 +1,9 @@
 {
+  "estado": "activa",
   "titulo": "Terreno Av. Principal Urb. Club de Campo",
   "operacion": "Venta",
   "tipo": "Terreno",
-  "precio": "100000",
+  "precio": "110000",
   "ubicacion": "Urbanizacion Club de Campo, Av Principal, calle Roraima",
   "mapa_url": "https://maps.app.goo.gl/TBPV4oj8BC4XG6GPA",
   "area_terreno": "1027",
