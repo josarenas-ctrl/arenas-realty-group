@@ -4,11 +4,11 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Terreno en Venta Lomas de Club de Campo — Venta | Arenas Realty Group</title>
-<meta name="description" content="Terreno de 540 m² en Lomas de Club de Campo, con hermosa vista panorámica. Acceso pavimentado, documentación al día, venta por registro.">
+<meta name="description" content="Terreno de 540 m² en Lomas de Club de Campo, con hermosa vista panorámica. Acceso pavimentado, documentación al día, venta por registro. Ubicado en Municip">
 <link rel="canonical" href="https://www.arenasrealtygroup.com/propiedades/terreno-lomas-club-campo.html">
 <meta property="og:type" content="website">
-<meta property="og:title" content="Terreno Lomas de Club de Campo — USD 12.000">
-<meta property="og:description" content="Terreno de 540 m² con hermosa vista, acceso pavimentado, documentación al día. Municipio Carrizal.">
+<meta property="og:title" content="Terreno en Venta Lomas de Club de Campo — USD 12.000">
+<meta property="og:description" content="Terreno de 540 m² en Lomas de Club de Campo, con hermosa vista panorámica. Acceso pavimentado, documentación al día, venta por registro. Ubicado en Municip">
 <meta property="og:url" content="https://www.arenasrealtygroup.com/propiedades/terreno-lomas-club-campo.html">
 <meta property="og:image" content="https://www.arenasrealtygroup.com/images/uploads/lomas-1.webp">
 <meta name="twitter:card" content="summary_large_image">
@@ -104,8 +104,7 @@
       <img src="/images/uploads/lomas-4.webp" alt="" loading="lazy" decoding="async"
            onload="this.classList.add('loaded'); var s=this.previousElementSibling; if(s) s.remove();"
            onerror="this.closest('.gallery-item').classList.add('g-error'); this.remove();">
-    </div>
-  </div>
+    </div></div>
   <span class="badge">Venta · Terreno</span>
   <h1>Terreno en Venta Lomas de Club de Campo</h1>
   <div class="price">USD 12.000</div>
@@ -124,11 +123,11 @@
   </div>
   <script>
     function compartirPropiedad(){
-      const data = { title: "Terreno en Venta Lomas de Club de Campo", text: "Terreno Lomas de Club de Campo — USD 12.000", url: "https://www.arenasrealtygroup.com/propiedades/terreno-lomas-club-campo.html" };
+      const data = { title: "Terreno en Venta Lomas de Club de Campo", text: "Terreno en Venta Lomas de Club de Campo — USD 12.000", url: "https://www.arenasrealtygroup.com/propiedades/terreno-lomas-club-campo.html" };
       if(navigator.share){
         navigator.share(data).catch(()=>{});
       } else {
-        window.open('https://wa.me/?text=Terreno%20Lomas%20de%20Club%20de%20Campo%20%E2%80%94%20USD%2012.000%0Ahttps%3A%2F%2Fwww.arenasrealtygroup.com%2Fpropiedades%2Fterreno-lomas-club-campo.html', '_blank');
+        window.open('https://wa.me/?text=Terreno%20en%20Venta%20Lomas%20de%20Club%20de%20Campo%20%E2%80%94%20USD%2012.000%0Ahttps%3A%2F%2Fwww.arenasrealtygroup.com%2Fpropiedades%2Fterreno-lomas-club-campo.html', '_blank');
       }
     }
   </script>
@@ -181,41 +180,71 @@
   }
 
   function mostrar(i){
-    fotos = imagenes();
-    if(!fotos.length) return;
-    idx = (i + fotos.length) % fotos.length;
-    if(!box) crear();
-    imgEl.src = fotos[idx].src;
-    imgEl.alt = "Foto " + (idx + 1) + " de " + fotos.length;
-    cnt.textContent = (idx + 1) + " / " + fotos.length;
-    box.classList.add('open');
-    lastFocus = document.activeElement;
-    closeB.focus();
-    document.body.style.overflow = 'hidden';
+    var n = fotos.length;
+    idx = (i + n) % n;
+    imgEl.src = fotos[idx];
+    cnt.textContent = (idx + 1) + ' / ' + n;
+    if(n > 1){
+      new Image().src = fotos[(idx + 1) % n];
+      new Image().src = fotos[(idx - 1 + n) % n];
+    }
   }
 
   function mover(delta){
-    if(!box || !box.classList.contains('open')) return;
-    mostrar(idx + delta);
+    if(fotos.length > 1) mostrar(idx + delta);
+  }
+
+  function teclas(e){
+    if(e.key === 'Escape') cerrar();
+    else if(e.key === 'ArrowRight') mover(1);
+    else if(e.key === 'ArrowLeft') mover(-1);
+  }
+
+  function abrir(i){
+    fotos = imagenes().map(function(im){ return im.getAttribute('src'); });
+    if(!fotos.length) return;
+    if(!box) crear();
+    lastFocus = document.activeElement;
+    var varias = fotos.length > 1;
+    prevB.style.display = varias ? '' : 'none';
+    nextB.style.display = varias ? '' : 'none';
+    cnt.style.display = varias ? '' : 'none';
+    box.classList.add('open');
+    document.body.style.overflow = 'hidden';
+    mostrar(i);
+    document.addEventListener('keydown', teclas);
+    closeB.focus();
   }
 
   function cerrar(){
     if(!box) return;
     box.classList.remove('open');
     document.body.style.overflow = '';
-    if(lastFocus) lastFocus.focus();
+    imgEl.removeAttribute('src');
+    document.removeEventListener('keydown', teclas);
+    if(lastFocus && lastFocus.focus) lastFocus.focus();
   }
 
   gal.addEventListener('click', function(e){
-    var img = e.target.closest('.gallery-item img');
-    if(img) mostrar(Array.prototype.indexOf.call(imagenes(), img));
+    var im = e.target.closest ? e.target.closest('.gallery-item img') : null;
+    if(!im) return;
+    abrir(imagenes().indexOf(im));
   });
 
-  document.addEventListener('keydown', function(e){
-    if(!box || !box.classList.contains('open')) return;
-    if(e.key === 'Escape') cerrar();
-    if(e.key === 'ArrowLeft') mover(-1);
-    if(e.key === 'ArrowRight') mover(1);
+  // Accesible con teclado: Tab hasta la foto y Enter para ampliar.
+  gal.addEventListener('keydown', function(e){
+    if(e.key !== 'Enter') return;
+    var im = e.target;
+    if(im && im.tagName === 'IMG'){
+      e.preventDefault();
+      abrir(imagenes().indexOf(im));
+    }
+  });
+  imagenes().forEach(function(im){
+    im.setAttribute('tabindex', '0');
+    im.setAttribute('aria-label', 'Ampliar foto');
   });
 })();
 </script>
+<script src="/navidad.js" defer></script></body>
+</html>
