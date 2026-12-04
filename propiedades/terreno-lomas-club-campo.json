@@ -1,0 +1,25 @@
+{
+  "titulo": "Terreno en Venta Lomas de Club de Campo",
+  "operacion": "Venta",
+  "tipo": "Terreno",
+  "precio": "12000",
+  "ubicacion": "Urbanizacion Club de Campo",
+  "mapa_url": "https://maps.app.goo.gl/TBPV4oj8BC4XG6GPA",
+  "area_terreno": "540",
+  "area_construccion": "",
+  "habitaciones": "",
+  "banos": "",
+  "estacionamientos": "",
+  "descripcion": "Terreno de 540 m² en Lomas de Club de Campo, con hermosa vista panorámica. Acceso pavimentado, documentación al día, venta por registro. Ubicado en Municipio Carrizal, zona tranquila y exclusiva. Ideal para construir casa de fin de semana o vivienda principal.",
+  "caracteristicas": "Hermosa Vista\nAcceso pavimentado\nVenta por registro documentacion al dia\nMunicipio Carrizal",
+  "fotos": [
+    "/images/uploads/lomas-1.webp",
+    "/images/uploads/lomas-2.webp",
+    "/images/uploads/lomas-3.webp",
+    "/images/uploads/lomas-4.webp"
+  ],
+  "video_url": "",
+  "asesor": "José A Arenas D.",
+  "whatsapp_asesor": "+584149218120",
+  "publicada": true
+}
