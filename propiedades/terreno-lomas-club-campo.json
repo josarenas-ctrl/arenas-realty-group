@@ -14,10 +14,10 @@
   "descripcion": "Terreno de 540 m² en Lomas de Club de Campo, con hermosa vista panorámica. Acceso pavimentado, documentación al día, venta por registro. Ubicado en Sector Club de Campo, fundos Cagigal y Dos Potreros del Medio, Municipio Carrizal, zona tranquila y exclusiva. Ideal para construir casa de fin de semana o vivienda principal.",
   "caracteristicas": "Hermosa Vista.\nAcceso pavimentado\nVenta por registro documentacion al dia\nMunicipio Carrizal",
   "fotos": [
-    "/images/uploads/lomas-1.webp",
     "/images/uploads/lomas-2.webp",
     "/images/uploads/lomas-3.webp",
-    "/images/uploads/lomas-4.webp"
+    "/images/uploads/lomas-4.webp",
+    "/images/uploads/lomas-1.webp"
   ],
   "video_url": "",
   "asesor": "José A Arenas D.",
