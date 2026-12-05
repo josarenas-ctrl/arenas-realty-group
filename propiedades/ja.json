@@ -1,0 +1,22 @@
+{
+  "titulo": "Ja",
+  "operacion": "Venta",
+  "tipo": "Penthouse",
+  "precio": "10",
+  "ubicacion": "Ja",
+  "mapa_url": "Ja",
+  "area_construccion": "60",
+  "descripcion": "Ja",
+  "caracteristicas": "Ja",
+  "asesor": "José Arenas",
+  "whatsapp_asesor": "+584149218120",
+  "fotos": [
+    "/images/propiedades/ja/foto-01.jpg",
+    "/images/propiedades/ja/foto-02.jpg",
+    "/images/propiedades/ja/foto-03.jpg",
+    "/images/propiedades/ja/foto-04.jpg",
+    "/images/propiedades/ja/foto-05.jpg",
+    "/images/propiedades/ja/foto-06.jpg"
+  ],
+  "publicada": false
+}
