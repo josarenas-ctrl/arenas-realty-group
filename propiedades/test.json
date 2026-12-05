@@ -1,0 +1,26 @@
+{
+  "estado": "activa",
+  "titulo": "test",
+  "operacion": "Venta",
+  "tipo": "Casa",
+  "precio": "10",
+  "ubicacion": "test",
+  "mapa_url": "",
+  "area_terreno": "100",
+  "area_construccion": "test",
+  "habitaciones": "2",
+  "banos": "1",
+  "estacionamientos": "1",
+  "descripcion": "test",
+  "caracteristicas": "test",
+  "fotos": [
+    "/images/propiedades/test/lomas-01.jpg",
+    "/images/propiedades/test/lomas-02.jpg",
+    "/images/propiedades/test/lomas-03.jpg",
+    "/images/propiedades/test/lomas-04.jpg"
+  ],
+  "video_url": "",
+  "asesor": "test",
+  "whatsapp_asesor": "+584149218120",
+  "publicada": true
+}
