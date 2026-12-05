@@ -393,7 +393,7 @@ export default {
         if (getResp.ok) return json({ error: "Ya existe una propiedad con ese slug: " + slug }, 409, cors);
         if (getResp.status !== 404) {
           console.error("GitHub GET falló", getResp.status);
-          return json({ error: "No se pudo consultar GitHub" }, 502, cors);
+          return json({ error: "No se pudo consultar GitHub (HTTP " + getResp.status + ")" }, 502, cors);
         }
 
         // --- Fotos: copiar de R2 a images/propiedades/<slug>/ (valida todas antes de escribir) ---
@@ -433,7 +433,7 @@ export default {
                 return json({ error: "GitHub: " + (d.message || r.status) + " (foto " + n + "). Reintenta." }, 502, cors);
               }
             } else if (!ya.ok) {
-              return json({ error: "No se pudo consultar GitHub (foto " + n + ")" }, 502, cors);
+              return json({ error: "No se pudo consultar GitHub (foto " + n + ", HTTP " + ya.status + ")" }, 502, cors);
             }
             fotosRutas.push("/" + rutaRepo);
           }
