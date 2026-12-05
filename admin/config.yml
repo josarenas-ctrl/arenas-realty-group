@@ -57,6 +57,14 @@ collections:
         name: "fotos"
         widget: "image"
         multiple: true
+        media_libraries:
+          default:
+            config:
+              transformations:
+                raster_image:
+                  format: webp
+                  quality: 80
+                  width: 1600
         media_folder: "/images/propiedades/{{slug}}"
         public_folder: "/images/propiedades/{{slug}}"
       - { label: "Link de video (YouTube, Instagram, TikTok, etc.)", name: "video_url", widget: "string", required: false, hint: "Pega el link del video, no subas el archivo directamente." }
