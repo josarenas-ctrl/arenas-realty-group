@@ -396,6 +396,50 @@ export default {
           return json({ error: "No se pudo consultar GitHub" }, 502, cors);
         }
 
+        // --- Fotos: copiar de R2 a images/propiedades/<slug>/ (valida todas antes de escribir) ---
+        const fotosRutas = [];
+        if (env.R2) {
+          const tipoFoto = u => (u[0]===0xFF && u[1]===0xD8 && u[2]===0xFF) ? "jpg"
+            : (u[0]===0x89 && u[1]===0x50 && u[2]===0x4E && u[3]===0x47) ? "png"
+            : (u[0]===0x52 && u[1]===0x49 && u[2]===0x46 && u[3]===0x46 && u[8]===0x57 && u[9]===0x45 && u[10]===0x42 && u[11]===0x50) ? "webp" : null;
+          const fotoB64 = u => { let t = ""; for (let i = 0; i < u.length; i += 0x8000) t += String.fromCharCode.apply(null, u.subarray(i, i + 0x8000)); return btoa(t); };
+          const lst = await env.R2.list({ prefix: `${batch}/fotos/` });
+          const objs = (lst.objects || []).sort((x, y) => new Date(x.uploaded) - new Date(y.uploaded));
+          if (objs.length > 15) return json({ error: "Máximo 15 fotos por publicación (hay " + objs.length + ")" }, 400, cors);
+          const listas = [];
+          for (const o of objs) {
+            const obj = await env.R2.get(o.key);
+            if (!obj) continue;
+            const bytes = new Uint8Array(await obj.arrayBuffer());
+            const ext = tipoFoto(bytes);
+            if (!ext) return json({ error: "Foto no válida (no es JPG, PNG ni WebP): " + o.key.split("/").pop() + ". No se publicó nada." }, 422, cors);
+            listas.push({ bytes, ext });
+          }
+          let n = 0;
+          for (const f of listas) {
+            n++;
+            const rutaRepo = `images/propiedades/${slug}/foto-${String(n).padStart(2, "0")}.${f.ext}`;
+            const apiF = `https://api.github.com/repos/${REPO}/contents/${rutaRepo}`;
+            const ya = await fetch(apiF + "?ref=" + BRANCH, { headers: gh });
+            if (ya.status === 404) {
+              const r = await fetch(apiF, {
+                method: "PUT",
+                headers: { ...gh, "Content-Type": "application/json" },
+                body: JSON.stringify({ message: "Captación: foto " + n + " de " + slug, content: fotoB64(f.bytes), branch: BRANCH })
+              });
+              if (!r.ok) {
+                const d = await r.json().catch(() => ({}));
+                console.error("GitHub foto falló", r.status, d.message);
+                return json({ error: "GitHub: " + (d.message || r.status) + " (foto " + n + "). Reintenta." }, 502, cors);
+              }
+            } else if (!ya.ok) {
+              return json({ error: "No se pudo consultar GitHub (foto " + n + ")" }, 502, cors);
+            }
+            fotosRutas.push("/" + rutaRepo);
+          }
+          publicJSON.fotos = fotosRutas;
+        }
+
         const putResp = await fetch(api, {
           method: "PUT",
           headers: { ...gh, "Content-Type": "application/json" },
