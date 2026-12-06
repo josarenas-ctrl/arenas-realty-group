@@ -5,7 +5,8 @@ backend:
   name: github
   repo: josarenas-ctrl/arenas-realty-group
   branch: cloudflare-test
-  base_url: https://arenas-auth.arenasrealtygroup1.workers.dev
+  auth_type: additions
+  base_url: https://sveltia-cms-additions.arenasrealtygroup1.workers.dev
   auth_endpoint: auth
 
 media_folder: "images/uploads"
