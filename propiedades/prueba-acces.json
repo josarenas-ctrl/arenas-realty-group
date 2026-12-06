@@ -1,0 +1,23 @@
+{
+  "estado": "activa",
+  "titulo": "prueba acces",
+  "operacion": "Venta",
+  "tipo": "Casa",
+  "precio": "10",
+  "ubicacion": "hshs",
+  "mapa_url": "",
+  "area_terreno": "",
+  "area_construccion": "",
+  "habitaciones": "",
+  "banos": "",
+  "estacionamientos": "",
+  "descripcion": "dada",
+  "caracteristicas": "",
+  "fotos": [
+    "/images/uploads/1.webp"
+  ],
+  "video_url": "",
+  "asesor": "Ja",
+  "whatsapp_asesor": "+584149218120",
+  "publicada": false
+}
