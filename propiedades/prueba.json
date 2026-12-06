@@ -1,0 +1,24 @@
+{
+  "estado": "activa",
+  "titulo": "Prueba",
+  "operacion": "Venta",
+  "tipo": "Townhouse",
+  "precio": "10",
+  "ubicacion": "Hshsj",
+  "mapa_url": "",
+  "area_terreno": "",
+  "area_construccion": "",
+  "habitaciones": "",
+  "banos": "",
+  "estacionamientos": "",
+  "descripcion": "Ususus",
+  "caracteristicas": "",
+  "fotos": [
+    "/images/uploads/11.webp",
+    "/images/uploads/1000645644.webp"
+  ],
+  "video_url": "",
+  "asesor": "Hsh",
+  "whatsapp_asesor": "Jdjdjdjd",
+  "publicada": false
+}
