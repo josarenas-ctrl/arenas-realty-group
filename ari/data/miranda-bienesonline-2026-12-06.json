@@ -3,7 +3,7 @@
   "portal": "bienesonline",
   "operacion": "alquiler",
   "url_busqueda": "https://bienesonline.ai/es/search-properties?country=Venezuela&search=propiedades+en+alquiler+miranda",
-  "scrapeado_en": "2026-12-06T06:41:25.033Z",
+  "scrapeado_en": "2026-12-06T20:07:01.020Z",
   "total": 100,
   "anuncios": [
     {
@@ -258,6 +258,17 @@
       "tipo": "Apartamento",
       "operacion_detectada": "ALQUILER",
       "ubicacion": "Guarenas, Miranda"
+    },
+    {
+      "titulo": "apartamento en alquiler la castellana tlf  04242129768 rolando rodriguez codg 27-8994",
+      "enlace": "https://bienesonline.ai/es/venezuela/chacao/propiedad/141724-apartamento-en-alquiler-la-castellana-tlf-04242129768-rolando-rodriguez-codg-27-8994",
+      "precio_texto": "USD 3.300",
+      "habitaciones": 3,
+      "banos": 3,
+      "metros_cuadrados": 170,
+      "tipo": "Apartamento",
+      "operacion_detectada": "Alquiler",
+      "ubicacion": "Chacao, Miranda"
     },
     {
       "titulo": "apartamento en alquiler en nueva casarapa tlf  04242129768 rolando rodríguez",
@@ -713,13 +724,13 @@
     {
       "titulo": "apartamento en alquiler las mesetas de santa rosa de lima tlf  04242129768 rolando rodriguez codg 27...",
       "enlace": "https://bienesonline.ai/es/venezuela/baruta/propiedad/128995-apartamento-en-alquiler-las-mesetas-de-santa-rosa-de-lima-tlf-04242129768-rolando-rodriguez-codg-27-4799",
-      "precio_texto": "USD 1.300",
+      "precio_texto": "USD 500",
       "habitaciones": 2,
       "banos": 2,
       "metros_cuadrados": 89,
-      "tipo": "Apartamento",
-      "operacion_detectada": "Alquiler",
-      "ubicacion": "Leoncio Martínez, Miranda"
+      "tipo": "Local",
+      "operacion_detectada": "alquiler",
+      "ubicacion": "Guarenas, Miranda"
     },
     {
       "titulo": "apartamento alquiler campo alegre tlf 04242129768 rolando Rodríguez",
@@ -1094,17 +1105,6 @@
       "tipo": "Apartamento",
       "operacion_detectada": "alquiler",
       "ubicacion": "Chacao, Miranda"
-    },
-    {
-      "titulo": "galpón alquiler boleíta sur tlf 04242129768 rolando rodríguez",
-      "enlace": "https://bienesonline.ai/es/venezuela/sucre/propiedad/34103-galpon-alquiler-boleita-sur-tlf-04242129768-rolando-rodriguez",
-      "precio_texto": "USD 8.500",
-      "habitaciones": null,
-      "banos": null,
-      "metros_cuadrados": null,
-      "tipo": "",
-      "operacion_detectada": "",
-      "ubicacion": "Sucre, Miranda"
     }
   ],
   "diagnostico": {
