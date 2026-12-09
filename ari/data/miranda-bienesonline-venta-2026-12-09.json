@@ -3,7 +3,7 @@
   "portal": "bienesonline",
   "operacion": "venta",
   "url_busqueda": "https://bienesonline.ai/es/search-properties?country=Venezuela&search=propiedades+en+venta+miranda",
-  "scrapeado_en": "2026-12-09T03:29:40.217Z",
+  "scrapeado_en": "2026-12-09T20:17:46.776Z",
   "total": 91,
   "anuncios": [
     {
@@ -535,17 +535,6 @@
       "ubicacion": "San Antonio de Los Altos, Miranda"
     },
     {
-      "titulo": "Amplio Apartamento en Venta San Antonio de los Altos, Con Amplias Áreas Sociales y Deportivas",
-      "enlace": "https://bienesonline.ai/es/venezuela/san-antonio-de-los-altos/propiedad/52680-amplio-apartamento-en-venta-san-antonio-de-los-altos-con-amplias-areas-sociales-y-deportivas",
-      "precio_texto": "USD 130.000",
-      "habitaciones": 3,
-      "banos": 3,
-      "metros_cuadrados": 99,
-      "tipo": "Apartamento",
-      "operacion_detectada": "Venta",
-      "ubicacion": "San Antonio de Los Altos, Miranda"
-    },
-    {
       "titulo": "Extraordinario Terreno en Venta en Urb. Privada Club De Campo, San Antonio de los Altos",
       "enlace": "https://bienesonline.ai/es/venezuela/san-antonio-de-los-altos/propiedad/25157-extraordinario-terreno-en-venta-en-urb-privada-club-de-campo-san-antonio-de-los-altos",
       "precio_texto": "USD 30.000",
@@ -553,6 +542,17 @@
       "banos": null,
       "metros_cuadrados": null,
       "tipo": "Terreno",
+      "operacion_detectada": "Venta",
+      "ubicacion": "San Antonio de Los Altos, Miranda"
+    },
+    {
+      "titulo": "Amplio Apartamento en Venta San Antonio de los Altos, Con Amplias Áreas Sociales y Deportivas",
+      "enlace": "https://bienesonline.ai/es/venezuela/san-antonio-de-los-altos/propiedad/52680-amplio-apartamento-en-venta-san-antonio-de-los-altos-con-amplias-areas-sociales-y-deportivas",
+      "precio_texto": "USD 130.000",
+      "habitaciones": 3,
+      "banos": 3,
+      "metros_cuadrados": 99,
+      "tipo": "Apartamento",
       "operacion_detectada": "Venta",
       "ubicacion": "San Antonio de Los Altos, Miranda"
     },

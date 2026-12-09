@@ -3,7 +3,7 @@
   "portal": "bienesonline",
   "operacion": "venta",
   "url_busqueda": "https://bienesonline.ai/es/search-properties?country=Venezuela&search=propiedades+en+venta+distrito+capital",
-  "scrapeado_en": "2026-12-09T03:29:42.607Z",
+  "scrapeado_en": "2026-12-09T20:17:49.873Z",
   "total": 100,
   "anuncios": [
     {
@@ -227,17 +227,6 @@
       "ubicacion": "Caracas, Distrito Capital"
     },
     {
-      "titulo": "casa en venta en alto prado tlf 04242129768 rolando rodriguez",
-      "enlace": "https://bienesonline.ai/es/venezuela/caracas/propiedad/79435-casa-en-venta-en-alto-prado-tlf-04242129768-rolando-rodriguez",
-      "precio_texto": "USD 390.000",
-      "habitaciones": 3,
-      "banos": 4,
-      "metros_cuadrados": 254,
-      "tipo": "Casa",
-      "operacion_detectada": "Venta",
-      "ubicacion": "Caracas, Distrito Capital"
-    },
-    {
       "titulo": "Apartamento en Venta Lomas de Prado del este G. 04143054662",
       "enlace": "https://bienesonline.ai/es/venezuela/caracas/propiedad/98747-apartamento-en-venta-lomas-de-prado-del-este-g-04143054662",
       "precio_texto": "USD 145.000",
@@ -245,6 +234,17 @@
       "banos": 2,
       "metros_cuadrados": 111,
       "tipo": "Apartamento",
+      "operacion_detectada": "Venta",
+      "ubicacion": "Caracas, Distrito Capital"
+    },
+    {
+      "titulo": "casa en venta en alto prado tlf 04242129768 rolando rodriguez",
+      "enlace": "https://bienesonline.ai/es/venezuela/caracas/propiedad/79435-casa-en-venta-en-alto-prado-tlf-04242129768-rolando-rodriguez",
+      "precio_texto": "USD 390.000",
+      "habitaciones": 3,
+      "banos": 4,
+      "metros_cuadrados": 254,
+      "tipo": "Casa",
       "operacion_detectada": "Venta",
       "ubicacion": "Caracas, Distrito Capital"
     },
@@ -337,23 +337,23 @@
       "ubicacion": "Caracas, Distrito Capital"
     },
     {
-      "titulo": "Venta de Casa en Prados del Este MLS #26-4475 Mirian Navarro",
-      "enlace": "https://bienesonline.ai/es/venezuela/caracas/propiedad/87160-venta-de-casa-en-prados-del-este-mls-26-4475-mirian-navarro",
-      "precio_texto": "USD 276.000",
-      "habitaciones": 4,
-      "banos": 5,
-      "metros_cuadrados": 300,
-      "tipo": "Casa",
-      "operacion_detectada": "Venta",
-      "ubicacion": "Caracas, Distrito Capital"
-    },
-    {
       "titulo": "Casa en Venta en Alto Prado  25-22467Zoraida Sánchez +58 4143653415",
       "enlace": "https://bienesonline.ai/es/venezuela/caracas/propiedad/34166-casa-en-venta-en-alto-prado-25-22467zoraida-sanchez-58-4143653415",
       "precio_texto": "USD 295.000",
       "habitaciones": 4,
       "banos": 3,
       "metros_cuadrados": 375,
+      "tipo": "Casa",
+      "operacion_detectada": "Venta",
+      "ubicacion": "Caracas, Distrito Capital"
+    },
+    {
+      "titulo": "Venta de Casa en Prados del Este MLS #26-4475 Mirian Navarro",
+      "enlace": "https://bienesonline.ai/es/venezuela/caracas/propiedad/87160-venta-de-casa-en-prados-del-este-mls-26-4475-mirian-navarro",
+      "precio_texto": "USD 276.000",
+      "habitaciones": 4,
+      "banos": 5,
+      "metros_cuadrados": 300,
       "tipo": "Casa",
       "operacion_detectada": "Venta",
       "ubicacion": "Caracas, Distrito Capital"
@@ -480,17 +480,6 @@
       "ubicacion": "Caracas, Distrito Capital"
     },
     {
-      "titulo": "Apartamento en venta Chacao MLS #26-18466. Fabiola Rodriguez 04145880547",
-      "enlace": "https://bienesonline.ai/es/venezuela/la-vega/propiedad/68724-apartamento-en-venta-chacao-mls-26-18466-fabiola-rodriguez-04145880547",
-      "precio_texto": "USD 200.000",
-      "habitaciones": 2,
-      "banos": 2,
-      "metros_cuadrados": 117,
-      "tipo": "Apartamento",
-      "operacion_detectada": "Venta",
-      "ubicacion": "La Vega, Distrito Capital"
-    },
-    {
       "titulo": "Edificio en Caracas (Sabana Grande) EN VENTA",
       "enlace": "https://bienesonline.ai/es/venezuela/el-recreo/propiedad/30388-edificio-en-caracas-sabana-grande-en-venta",
       "precio_texto": "USD 1.500.000",
@@ -500,6 +489,17 @@
       "tipo": "",
       "operacion_detectada": "",
       "ubicacion": "El Recreo, Distrito Capital"
+    },
+    {
+      "titulo": "Apartamento en venta Chacao MLS #26-18466. Fabiola Rodriguez 04145880547",
+      "enlace": "https://bienesonline.ai/es/venezuela/la-vega/propiedad/68724-apartamento-en-venta-chacao-mls-26-18466-fabiola-rodriguez-04145880547",
+      "precio_texto": "USD 200.000",
+      "habitaciones": 2,
+      "banos": 2,
+      "metros_cuadrados": 117,
+      "tipo": "Apartamento",
+      "operacion_detectada": "Venta",
+      "ubicacion": "La Vega, Distrito Capital"
     },
     {
       "titulo": "Apartamento en venta Las Palmas. Cod: 26-16440 Carla Mora 0412-5885892",
@@ -579,17 +579,6 @@
       "ubicacion": "Caracas, Distrito Capital"
     },
     {
-      "titulo": "Venta de Casa en Las Palmas MLS #27-3895 Mirian Navarro +58 414 924 0379",
-      "enlace": "https://bienesonline.ai/es/venezuela/caracas/propiedad/127903-venta-de-casa-en-las-palmas-mls-27-3895-mirian-navarro-58-414-924-0379",
-      "precio_texto": "USD 340.001",
-      "habitaciones": 6,
-      "banos": 7,
-      "metros_cuadrados": 601,
-      "tipo": "Casa",
-      "operacion_detectada": "Venta",
-      "ubicacion": "Caracas, Distrito Capital"
-    },
-    {
       "titulo": "Apartamento venta San Martin. Cod: 26-17347 Carla Mora 0412-5885892",
       "enlace": "https://bienesonline.ai/es/venezuela/caracas/propiedad/62870-apartamento-venta-san-martin-cod-26-17347-carla-mora-0412-5885892",
       "precio_texto": "USD 79.000",
@@ -598,6 +587,17 @@
       "metros_cuadrados": 129,
       "tipo": "Apartamento",
       "operacion_detectada": "venta",
+      "ubicacion": "Caracas, Distrito Capital"
+    },
+    {
+      "titulo": "Venta de Casa en Las Palmas MLS #27-3895 Mirian Navarro +58 414 924 0379",
+      "enlace": "https://bienesonline.ai/es/venezuela/caracas/propiedad/127903-venta-de-casa-en-las-palmas-mls-27-3895-mirian-navarro-58-414-924-0379",
+      "precio_texto": "USD 340.001",
+      "habitaciones": 6,
+      "banos": 7,
+      "metros_cuadrados": 601,
+      "tipo": "Casa",
+      "operacion_detectada": "Venta",
       "ubicacion": "Caracas, Distrito Capital"
     },
     {
@@ -777,6 +777,17 @@
       "ubicacion": "Caracas, Distrito Capital"
     },
     {
+      "titulo": "Apartamento en Venta Prado Humboldt G. 04143054662",
+      "enlace": "https://bienesonline.ai/es/venezuela/caracas/propiedad/124092-apartamento-en-venta-prado-humboldt-g-04143054662",
+      "precio_texto": "USD 160.000",
+      "habitaciones": 3,
+      "banos": 3,
+      "metros_cuadrados": 120,
+      "tipo": "Apartamento",
+      "operacion_detectada": "Venta",
+      "ubicacion": "Caracas, Distrito Capital"
+    },
+    {
       "titulo": "apartamento en venta terrazas del club hipico tlf  04242129768 rolando rodriguez codg 27-854",
       "enlace": "https://bienesonline.ai/es/venezuela/caracas/propiedad/119255-apartamento-en-venta-terrazas-del-club-hipico-tlf-04242129768-rolando-rodriguez-codg-27-854",
       "precio_texto": "USD 180.000",
@@ -794,17 +805,6 @@
       "habitaciones": 4,
       "banos": 5,
       "metros_cuadrados": 495,
-      "tipo": "Apartamento",
-      "operacion_detectada": "Venta",
-      "ubicacion": "Caracas, Distrito Capital"
-    },
-    {
-      "titulo": "Apartamento en Venta Prado Humboldt G. 04143054662",
-      "enlace": "https://bienesonline.ai/es/venezuela/caracas/propiedad/124092-apartamento-en-venta-prado-humboldt-g-04143054662",
-      "precio_texto": "USD 160.000",
-      "habitaciones": 3,
-      "banos": 3,
-      "metros_cuadrados": 120,
       "tipo": "Apartamento",
       "operacion_detectada": "Venta",
       "ubicacion": "Caracas, Distrito Capital"
@@ -898,23 +898,23 @@
       "ubicacion": "Caracas, Distrito Capital"
     },
     {
-      "titulo": "apartamento en venta en sebucán tlf  04242129768 rolando rodriguez  codg 27-2954",
-      "enlace": "https://bienesonline.ai/es/venezuela/caracas/propiedad/124398-apartamento-en-venta-en-sebucan-tlf-04242129768-rolando-rodriguez-codg-27-2954",
-      "precio_texto": "USD 147.000",
-      "habitaciones": 2,
-      "banos": 2,
-      "metros_cuadrados": 85,
-      "tipo": "Apartamento",
-      "operacion_detectada": "Venta",
-      "ubicacion": "Caracas, Distrito Capital"
-    },
-    {
       "titulo": "Apartamento en Venta El Paraiso G. 04143054662",
       "enlace": "https://bienesonline.ai/es/venezuela/caracas/propiedad/123754-apartamento-en-venta-el-paraiso-g-04143054662",
       "precio_texto": "USD 45.000",
       "habitaciones": 1,
       "banos": 1,
       "metros_cuadrados": 31,
+      "tipo": "Apartamento",
+      "operacion_detectada": "Venta",
+      "ubicacion": "Caracas, Distrito Capital"
+    },
+    {
+      "titulo": "apartamento en venta en sebucán tlf  04242129768 rolando rodriguez  codg 27-2954",
+      "enlace": "https://bienesonline.ai/es/venezuela/caracas/propiedad/124398-apartamento-en-venta-en-sebucan-tlf-04242129768-rolando-rodriguez-codg-27-2954",
+      "precio_texto": "USD 147.000",
+      "habitaciones": 2,
+      "banos": 2,
+      "metros_cuadrados": 85,
       "tipo": "Apartamento",
       "operacion_detectada": "Venta",
       "ubicacion": "Caracas, Distrito Capital"
@@ -1074,23 +1074,23 @@
       "ubicacion": "Caracas, Distrito Capital"
     },
     {
-      "titulo": "Apartamento en Venta Bello Monte G. 04143054662",
-      "enlace": "https://bienesonline.ai/es/venezuela/caracas/propiedad/128518-apartamento-en-venta-bello-monte-g-04143054662",
-      "precio_texto": "USD 170.000",
-      "habitaciones": 3,
-      "banos": 3,
-      "metros_cuadrados": 234,
-      "tipo": "Apartamento",
-      "operacion_detectada": "Venta",
-      "ubicacion": "Caracas, Distrito Capital"
-    },
-    {
       "titulo": "apartamento en venta en las mercedes tlf  04242129768 rolando rodriguez codg 26-21475",
       "enlace": "https://bienesonline.ai/es/venezuela/caracas/propiedad/92005-apartamento-en-venta-en-las-mercedes-tlf-04242129768-rolando-rodriguez-codg-26-21475",
       "precio_texto": "USD 230.000",
       "habitaciones": 3,
       "banos": 3,
       "metros_cuadrados": 163,
+      "tipo": "Apartamento",
+      "operacion_detectada": "Venta",
+      "ubicacion": "Caracas, Distrito Capital"
+    },
+    {
+      "titulo": "Apartamento en Venta Bello Monte G. 04143054662",
+      "enlace": "https://bienesonline.ai/es/venezuela/caracas/propiedad/128518-apartamento-en-venta-bello-monte-g-04143054662",
+      "precio_texto": "USD 170.000",
+      "habitaciones": 3,
+      "banos": 3,
+      "metros_cuadrados": 234,
       "tipo": "Apartamento",
       "operacion_detectada": "Venta",
       "ubicacion": "Caracas, Distrito Capital"
