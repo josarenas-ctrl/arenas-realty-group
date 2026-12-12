@@ -3,7 +3,7 @@
   "portal": "bienesonline",
   "operacion": "venta",
   "url_busqueda": "https://bienesonline.ai/es/search-properties?country=Venezuela&search=propiedades+en+venta+miranda",
-  "scrapeado_en": "2026-12-12T05:31:16.181Z",
+  "scrapeado_en": "2026-12-12T21:50:58.451Z",
   "total": 91,
   "anuncios": [
     {
@@ -491,17 +491,6 @@
       "ubicacion": "Higuerote, Miranda"
     },
     {
-      "titulo": "Casa En Venta Colinas De Carrizal. Anexo Independiente 26-21827",
-      "enlace": "https://bienesonline.ai/es/venezuela/carrizal/propiedad/100602-casa-en-venta-colinas-de-carrizal-anexo-independiente-26-21827",
-      "precio_texto": "USD 135.000",
-      "habitaciones": 4,
-      "banos": 3,
-      "metros_cuadrados": 160,
-      "tipo": "Casa",
-      "operacion_detectada": "Venta",
-      "ubicacion": "Carrizal, Miranda"
-    },
-    {
       "titulo": "Casa En Venta  -  MLS #27-101  -  Guatire",
       "enlace": "https://bienesonline.ai/es/venezuela/guatire/propiedad/117598-casa-en-venta-mls-27-101-guatire",
       "precio_texto": "USD 63.000",
@@ -511,6 +500,17 @@
       "tipo": "Casa",
       "operacion_detectada": "Venta",
       "ubicacion": "Guatire, Miranda"
+    },
+    {
+      "titulo": "Casa En Venta Colinas De Carrizal. Anexo Independiente 26-21827",
+      "enlace": "https://bienesonline.ai/es/venezuela/carrizal/propiedad/100602-casa-en-venta-colinas-de-carrizal-anexo-independiente-26-21827",
+      "precio_texto": "USD 135.000",
+      "habitaciones": 4,
+      "banos": 3,
+      "metros_cuadrados": 160,
+      "tipo": "Casa",
+      "operacion_detectada": "Venta",
+      "ubicacion": "Carrizal, Miranda"
     },
     {
       "titulo": "Vendo remate apartamento remodelado san Antonio de los altos helechos",
