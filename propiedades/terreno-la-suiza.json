@@ -1,0 +1,26 @@
+{
+  "titulo": "Terreno Urbanizacion La Suiza",
+  "operacion": "Venta",
+  "tipo": "Terreno",
+  "precio": "38000",
+  "ubicacion": "Urbanizacion La Suiza, San Antonio de los Altos, Municipio Los Salias, edo Miranda, Venezuela",
+  "mapa_url": "https://maps.app.goo.gl/5TkgYR5e44CNoF1t6",
+  "area_terreno": "1214",
+  "area_construccion": "",
+  "habitaciones": "",
+  "banos": "",
+  "estacionamientos": "",
+  "descripcion": "Se Ofrece en Venta Terreno ubicado en el sector El Pozo San Antonio de los Altos de 1.214 Mts2. Terraceado, luz y Agua con acceso via asfaltada. Documentacion en regla.",
+  "caracteristicas": "Terraceado: Sí\nServicio de agua: Sí\nServicio de luz: Sí\nAcceso asfaltado: Sí\nDocumentación en regla: Sí\nSuperficie: 1.214 m²\nUbicación: Sector El Pozo\nUrbanización: La Suiza\nMunicipio: Los Salias\nEstado: Miranda\nZona: San Antonio de los Altos\nTopografía: Terraceado\nFrente: Por confirmar\nFondo: Por confirmar\nServicios: Agua, Luz, Acceso asfaltado\nUso de suelo: Residencial\nEntorno: Urbano consolidado\nCercanía: Comercio, transporte, colegios\nSeguridad: Zona tranquila",
+  "fotos": [
+    "/images/uploads/tlsuiza-01.webp",
+    "/images/uploads/tlsuiza-02.webp",
+    "/images/uploads/tlsuiza-03.webp",
+    "/images/uploads/tlsuiza-04.webp",
+    "/images/uploads/tlsuiza-05.webp"
+  ],
+  "video_url": "",
+  "asesor": "José A Arenas D.",
+  "whatsapp_asesor": "+584149218120",
+  "publicada": true
+}
