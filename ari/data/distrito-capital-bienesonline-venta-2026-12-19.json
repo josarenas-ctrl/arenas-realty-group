@@ -3,7 +3,7 @@
   "portal": "bienesonline",
   "operacion": "venta",
   "url_busqueda": "https://bienesonline.ai/es/search-properties?country=Venezuela&search=propiedades+en+venta+distrito+capital",
-  "scrapeado_en": "2026-12-19T11:42:44.058Z",
+  "scrapeado_en": "2026-12-19T21:00:53.839Z",
   "total": 100,
   "anuncios": [
     {
@@ -60,6 +60,17 @@
       "tipo": "Apartamento",
       "operacion_detectada": "Venta",
       "ubicacion": "El Valle, Distrito Capital"
+    },
+    {
+      "titulo": "apartamento en venta la candelaria tlf  04242129768 rolandfo rodriguez codg 27-9628",
+      "enlace": "https://bienesonline.ai/es/venezuela/la-candelaria/propiedad/144564-apartamento-en-venta-la-candelaria-tlf-04242129768-rolandfo-rodriguez-codg-27-9628",
+      "precio_texto": "USD 115.000",
+      "habitaciones": 4,
+      "banos": 3,
+      "metros_cuadrados": 140,
+      "tipo": "Apartamento",
+      "operacion_detectada": "Venta",
+      "ubicacion": "El Paraíso, Distrito Capital"
     },
     {
       "titulo": "Casa en venta en Alto Prado",
@@ -761,17 +772,6 @@
       "habitaciones": 3,
       "banos": 2,
       "metros_cuadrados": 130,
-      "tipo": "Apartamento",
-      "operacion_detectada": "Venta",
-      "ubicacion": "Caracas, Distrito Capital"
-    },
-    {
-      "titulo": "26-21951 Apartamento\tVenta\tChacao",
-      "enlace": "https://bienesonline.ai/es/venezuela/caracas/propiedad/113713-26-21951-apartamento-venta-chacao",
-      "precio_texto": "USD 108.000",
-      "habitaciones": 3,
-      "banos": 2,
-      "metros_cuadrados": 122,
       "tipo": "Apartamento",
       "operacion_detectada": "Venta",
       "ubicacion": "Caracas, Distrito Capital"

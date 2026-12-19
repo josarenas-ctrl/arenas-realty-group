@@ -3,7 +3,7 @@
   "portal": "bienesonline",
   "operacion": "alquiler",
   "url_busqueda": "https://bienesonline.ai/es/search-properties?country=Venezuela&search=propiedades+en+alquiler+distrito+capital",
-  "scrapeado_en": "2026-12-19T11:42:45.076Z",
+  "scrapeado_en": "2026-12-19T21:00:54.917Z",
   "total": 100,
   "anuncios": [
     {
@@ -810,17 +810,6 @@
       "ubicacion": "Caracas, Distrito Capital"
     },
     {
-      "titulo": "26-9078 Apartamento en Alquiler La Castellana",
-      "enlace": "https://bienesonline.ai/es/venezuela/caracas/propiedad/113535-26-9078-apartamento-en-alquiler-la-castellana",
-      "precio_texto": "USD 2.500",
-      "habitaciones": null,
-      "banos": null,
-      "metros_cuadrados": null,
-      "tipo": "Apartamento",
-      "operacion_detectada": "Alquiler",
-      "ubicacion": "Caracas, Distrito Capital"
-    },
-    {
       "titulo": "apartamento alquiler lomas de las mercedes tlf 04242129768 rolando Rodríguez",
       "enlace": "https://bienesonline.ai/es/venezuela/caracas/propiedad/33245-apartamento-alquiler-lomas-de-las-mercedes-tlf-04242129768-rolando-rodriguez",
       "precio_texto": "USD 5.700",
@@ -1105,6 +1094,17 @@
       "tipo": "Local",
       "operacion_detectada": "Alquiler",
       "ubicacion": ""
+    },
+    {
+      "titulo": "ALQUILO APARTAMENTO EN RESIDENCIAS PARQUE CARABOBO PLAZA, A UNA CUADRA DE PARQUE CENTRAL",
+      "enlace": "https://bienesonline.ai/es/venezuela/san-agustin/propiedad/30276-alquilo-apartamento-en-residencias-parque-carabobo-plaza-a-una-cuadra-de-parque-central",
+      "precio_texto": "USD 400",
+      "habitaciones": 2,
+      "banos": 1,
+      "metros_cuadrados": 69,
+      "tipo": "Apartamento",
+      "operacion_detectada": "Alquiler",
+      "ubicacion": "San Agustín, Distrito Capital"
     }
   ],
   "diagnostico": {

@@ -3,8 +3,8 @@
   "portal": "bienesonline",
   "operacion": "venta",
   "url_busqueda": "https://bienesonline.ai/es/search-properties?country=Venezuela&search=propiedades+en+venta+miranda",
-  "scrapeado_en": "2026-12-19T11:42:42.024Z",
-  "total": 92,
+  "scrapeado_en": "2026-12-19T21:00:51.668Z",
+  "total": 93,
   "anuncios": [
     {
       "titulo": "CASA EN VENTA EN URB. CIUDAD MIRANDA CHARALLAVE API 6384",
@@ -640,6 +640,17 @@
       "habitaciones": 3,
       "banos": 2,
       "metros_cuadrados": 150,
+      "tipo": "Apartamento",
+      "operacion_detectada": "Venta",
+      "ubicacion": "Caracas, Distrito Capital"
+    },
+    {
+      "titulo": "27-9052 Apartamento en Venta Caracas Urb. Miranda",
+      "enlace": "https://bienesonline.ai/es/venezuela/caracas/propiedad/144567-27-9052-apartamento-en-venta-caracas-urb-miranda",
+      "precio_texto": "USD 180.000",
+      "habitaciones": 3,
+      "banos": 2,
+      "metros_cuadrados": 186,
       "tipo": "Apartamento",
       "operacion_detectada": "Venta",
       "ubicacion": "Caracas, Distrito Capital"
