@@ -3,7 +3,7 @@
   "portal": "bienesonline",
   "operacion": "alquiler",
   "url_busqueda": "https://bienesonline.ai/es/search-properties?country=Venezuela&search=propiedades+en+alquiler+distrito+capital",
-  "scrapeado_en": "2026-12-20T04:19:51.207Z",
+  "scrapeado_en": "2026-12-20T11:50:39.642Z",
   "total": 100,
   "anuncios": [
     {
@@ -150,23 +150,23 @@
       "ubicacion": "Caracas, Distrito Capital"
     },
     {
-      "titulo": "apartamento en alquiler lomas de las mercedes tlf  04242129768 rolando rodriguez codg 26-21032",
-      "enlace": "https://bienesonline.ai/es/venezuela/caracas/propiedad/87927-apartamento-en-alquiler-lomas-de-las-mercedes-tlf-04242129768-rolando-rodriguez-codg-26-21032",
-      "precio_texto": "USD 3.000",
-      "habitaciones": 2,
-      "banos": 2,
-      "metros_cuadrados": 126,
-      "tipo": "Apartamento",
-      "operacion_detectada": "Alquiler",
-      "ubicacion": "Caracas, Distrito Capital"
-    },
-    {
       "titulo": "Apartamento en Alquiler Manzanares G. 04143054662",
       "enlace": "https://bienesonline.ai/es/venezuela/caracas/propiedad/133124-apartamento-en-alquiler-manzanares-g-04143054662",
       "precio_texto": "USD 1.100",
       "habitaciones": 3,
       "banos": 3,
       "metros_cuadrados": 128,
+      "tipo": "Apartamento",
+      "operacion_detectada": "Alquiler",
+      "ubicacion": "Caracas, Distrito Capital"
+    },
+    {
+      "titulo": "apartamento en alquiler lomas de las mercedes tlf  04242129768 rolando rodriguez codg 26-21032",
+      "enlace": "https://bienesonline.ai/es/venezuela/caracas/propiedad/87927-apartamento-en-alquiler-lomas-de-las-mercedes-tlf-04242129768-rolando-rodriguez-codg-26-21032",
+      "precio_texto": "USD 3.000",
+      "habitaciones": 2,
+      "banos": 2,
+      "metros_cuadrados": 126,
       "tipo": "Apartamento",
       "operacion_detectada": "Alquiler",
       "ubicacion": "Caracas, Distrito Capital"
@@ -282,23 +282,23 @@
       "ubicacion": "Caracas, Distrito Capital"
     },
     {
-      "titulo": "Apartamento en Alquiler 26-2774   Zoraida Sánchez 04143653415",
-      "enlace": "https://bienesonline.ai/es/venezuela/caracas/propiedad/33992-apartamento-en-alquiler-26-2774-zoraida-sanchez-04143653415",
-      "precio_texto": "USD 699",
-      "habitaciones": 2,
-      "banos": 2,
-      "metros_cuadrados": 117,
-      "tipo": "Apartamento",
-      "operacion_detectada": "Alquiler",
-      "ubicacion": "Caracas, Distrito Capital"
-    },
-    {
       "titulo": "apartamento en alquiler las mercedes tlf  04242129768 rolando rodriguez codg 27-2319",
       "enlace": "https://bienesonline.ai/es/venezuela/caracas/propiedad/123265-apartamento-en-alquiler-las-mercedes-tlf-04242129768-rolando-rodriguez-codg-27-2319",
       "precio_texto": "USD 2.000",
       "habitaciones": 4,
       "banos": 3,
       "metros_cuadrados": 163,
+      "tipo": "Apartamento",
+      "operacion_detectada": "Alquiler",
+      "ubicacion": "Caracas, Distrito Capital"
+    },
+    {
+      "titulo": "Apartamento en Alquiler 26-2774   Zoraida Sánchez 04143653415",
+      "enlace": "https://bienesonline.ai/es/venezuela/caracas/propiedad/33992-apartamento-en-alquiler-26-2774-zoraida-sanchez-04143653415",
+      "precio_texto": "USD 699",
+      "habitaciones": 2,
+      "banos": 2,
+      "metros_cuadrados": 117,
       "tipo": "Apartamento",
       "operacion_detectada": "Alquiler",
       "ubicacion": "Caracas, Distrito Capital"
@@ -711,17 +711,6 @@
       "ubicacion": "Sucre, Distrito Capital"
     },
     {
-      "titulo": "Local en alquiler en Chuao. Casa de uso comercial",
-      "enlace": "https://bienesonline.ai/es/venezuela/caracas/propiedad/91139-local-en-alquiler-en-chuao-casa-de-uso-comercial",
-      "precio_texto": "USD 14.000",
-      "habitaciones": null,
-      "banos": null,
-      "metros_cuadrados": null,
-      "tipo": "Local",
-      "operacion_detectada": "Alquiler",
-      "ubicacion": "Caracas, Distrito Capital"
-    },
-    {
       "titulo": "Apartamento En Alquiler Los Campitos",
       "enlace": "https://bienesonline.ai/es/venezuela/caracas/propiedad/33477-apartamento-en-alquiler-los-campitos",
       "precio_texto": "USD 3.000",
@@ -729,6 +718,17 @@
       "banos": 3,
       "metros_cuadrados": 123,
       "tipo": "Apartamento",
+      "operacion_detectada": "Alquiler",
+      "ubicacion": "Caracas, Distrito Capital"
+    },
+    {
+      "titulo": "Local en alquiler en Chuao. Casa de uso comercial",
+      "enlace": "https://bienesonline.ai/es/venezuela/caracas/propiedad/91139-local-en-alquiler-en-chuao-casa-de-uso-comercial",
+      "precio_texto": "USD 14.000",
+      "habitaciones": null,
+      "banos": null,
+      "metros_cuadrados": null,
+      "tipo": "Local",
       "operacion_detectada": "Alquiler",
       "ubicacion": "Caracas, Distrito Capital"
     },
@@ -887,17 +887,6 @@
       "ubicacion": "Caracas, Distrito Capital"
     },
     {
-      "titulo": "Alquiler de Apartamento en Altamira 27-1290 Asdrubal Medina",
-      "enlace": "https://bienesonline.ai/es/venezuela/caracas/propiedad/120559-alquiler-de-apartamento-en-altamira-27-1290-asdrubal-medina",
-      "precio_texto": "USD 1.450",
-      "habitaciones": 2,
-      "banos": 2,
-      "metros_cuadrados": 89,
-      "tipo": "Apartamento",
-      "operacion_detectada": "Alquiler",
-      "ubicacion": "Caracas, Distrito Capital"
-    },
-    {
       "titulo": "apartamento alquiler Altamira   rolando rodriguez tlf 04242129768",
       "enlace": "https://bienesonline.ai/es/venezuela/caracas/propiedad/33056-apartamento-alquiler-altamira-rolando-rodriguez-tlf-04242129768",
       "precio_texto": "USD 2.700",
@@ -906,6 +895,17 @@
       "metros_cuadrados": 312,
       "tipo": "Apartamento",
       "operacion_detectada": "alquiler",
+      "ubicacion": "Caracas, Distrito Capital"
+    },
+    {
+      "titulo": "Alquiler de Apartamento en Altamira 27-1290 Asdrubal Medina",
+      "enlace": "https://bienesonline.ai/es/venezuela/caracas/propiedad/120559-alquiler-de-apartamento-en-altamira-27-1290-asdrubal-medina",
+      "precio_texto": "USD 1.450",
+      "habitaciones": 2,
+      "banos": 2,
+      "metros_cuadrados": 89,
+      "tipo": "Apartamento",
+      "operacion_detectada": "Alquiler",
       "ubicacion": "Caracas, Distrito Capital"
     },
     {
@@ -1096,15 +1096,15 @@
       "ubicacion": ""
     },
     {
-      "titulo": "ALQUILO APARTAMENTO EN RESIDENCIAS PARQUE CARABOBO PLAZA, A UNA CUADRA DE PARQUE CENTRAL",
-      "enlace": "https://bienesonline.ai/es/venezuela/san-agustin/propiedad/30276-alquilo-apartamento-en-residencias-parque-carabobo-plaza-a-una-cuadra-de-parque-central",
-      "precio_texto": "USD 400",
-      "habitaciones": 2,
-      "banos": 1,
-      "metros_cuadrados": 69,
+      "titulo": "apartamento en alquiler colinas de valle arriba  rolando rodriguez tlf 04242129768",
+      "enlace": "https://bienesonline.ai/es/venezuela/caracas/propiedad/33052-apartamento-en-alquiler-colinas-de-valle-arriba-rolando-rodriguez-tlf-04242129768",
+      "precio_texto": "USD 4.500",
+      "habitaciones": 4,
+      "banos": 5,
+      "metros_cuadrados": 271,
       "tipo": "Apartamento",
       "operacion_detectada": "Alquiler",
-      "ubicacion": "San Agustín, Distrito Capital"
+      "ubicacion": "Caracas, Distrito Capital"
     }
   ],
   "diagnostico": {
