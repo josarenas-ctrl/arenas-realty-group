@@ -3,8 +3,8 @@
   "portal": "bienesonline",
   "operacion": "venta",
   "url_busqueda": "https://bienesonline.ai/es/search-properties?country=Venezuela&search=propiedades+en+venta+miranda",
-  "scrapeado_en": "2026-12-21T04:48:07.009Z",
-  "total": 93,
+  "scrapeado_en": "2026-12-21T14:40:05.427Z",
+  "total": 95,
   "anuncios": [
     {
       "titulo": "CASA EN VENTA EN URB. CIUDAD MIRANDA CHARALLAVE API 6384",
@@ -115,6 +115,17 @@
       "tipo": "Apartamento",
       "operacion_detectada": "VENTA",
       "ubicacion": "Guatire, Miranda"
+    },
+    {
+      "titulo": "apartamento en venta mirador de los campitos  tlf 04242129768 rolando rodriguez codg 27-9751",
+      "enlace": "https://bienesonline.ai/es/venezuela/baruta/propiedad/144633-apartamento-en-venta-mirador-de-los-campitos-tlf-04242129768-rolando-rodriguez-codg-27-9751",
+      "precio_texto": "USD 470.000",
+      "habitaciones": 2,
+      "banos": 3,
+      "metros_cuadrados": 96,
+      "tipo": "Apartamento",
+      "operacion_detectada": "Venta",
+      "ubicacion": "Baruta, Miranda"
     },
     {
       "titulo": "Bella y acogedora casa en venta Colinas de Carrizal, Altos Miranda",
@@ -271,6 +282,17 @@
       "ubicacion": "San Antonio de Los Altos, Miranda"
     },
     {
+      "titulo": "apartamento en venta las mercedes tlf 04242129768 rolando rodriguez codg 27-9819",
+      "enlace": "https://bienesonline.ai/es/venezuela/baruta/propiedad/144635-apartamento-en-venta-las-mercedes-tlf-04242129768-rolando-rodriguez-codg-27-9819",
+      "precio_texto": "USD 650.000",
+      "habitaciones": 3,
+      "banos": 5,
+      "metros_cuadrados": 202,
+      "tipo": "Apartamento",
+      "operacion_detectada": "Venta",
+      "ubicacion": "Baruta, Miranda"
+    },
+    {
       "titulo": "apartamento en venta en nueva casarapa en Camino Real tlf  04242129768 rolando rodriguez codg 27-887...",
       "enlace": "https://bienesonline.ai/es/venezuela/guarenas/propiedad/140022-apartamento-en-venta-en-nueva-casarapa-en-camino-real-tlf-04242129768-rolando-rodriguez-codg-27-8870",
       "precio_texto": "USD 48.000",
@@ -306,13 +328,13 @@
     {
       "titulo": "edificio en venta las mercedes tlf  04242129768 rolando rodriguez codg 27-5245",
       "enlace": "https://bienesonline.ai/es/venezuela/baruta/propiedad/129770-edificio-en-venta-las-mercedes-tlf-04242129768-rolando-rodriguez-codg-27-5245",
-      "precio_texto": "USD 89.000",
-      "habitaciones": 3,
-      "banos": 3,
-      "metros_cuadrados": 220,
-      "tipo": "Apartamento",
+      "precio_texto": "USD 1.950.000",
+      "habitaciones": 7,
+      "banos": 8,
+      "metros_cuadrados": 1562,
+      "tipo": "Casa",
       "operacion_detectada": "Venta",
-      "ubicacion": "San Antonio de Los Altos, Miranda"
+      "ubicacion": "Baruta, Miranda"
     },
     {
       "titulo": "casa en venta puerto encantado tlf  04242129768 rolando rodriguez codg 27-8381",
@@ -491,17 +513,6 @@
       "ubicacion": "Higuerote, Miranda"
     },
     {
-      "titulo": "Casa En Venta  -  MLS #27-101  -  Guatire",
-      "enlace": "https://bienesonline.ai/es/venezuela/guatire/propiedad/117598-casa-en-venta-mls-27-101-guatire",
-      "precio_texto": "USD 63.000",
-      "habitaciones": 5,
-      "banos": 3,
-      "metros_cuadrados": 192,
-      "tipo": "Casa",
-      "operacion_detectada": "Venta",
-      "ubicacion": "Guatire, Miranda"
-    },
-    {
       "titulo": "Casa En Venta Colinas De Carrizal. Anexo Independiente 26-21827",
       "enlace": "https://bienesonline.ai/es/venezuela/carrizal/propiedad/100602-casa-en-venta-colinas-de-carrizal-anexo-independiente-26-21827",
       "precio_texto": "USD 135.000",
@@ -511,6 +522,17 @@
       "tipo": "Casa",
       "operacion_detectada": "Venta",
       "ubicacion": "Carrizal, Miranda"
+    },
+    {
+      "titulo": "Casa En Venta  -  MLS #27-101  -  Guatire",
+      "enlace": "https://bienesonline.ai/es/venezuela/guatire/propiedad/117598-casa-en-venta-mls-27-101-guatire",
+      "precio_texto": "USD 63.000",
+      "habitaciones": 5,
+      "banos": 3,
+      "metros_cuadrados": 192,
+      "tipo": "Casa",
+      "operacion_detectada": "Venta",
+      "ubicacion": "Guatire, Miranda"
     },
     {
       "titulo": "Vendo remate apartamento remodelado san Antonio de los altos helechos",
