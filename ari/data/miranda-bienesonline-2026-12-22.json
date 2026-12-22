@@ -3,7 +3,7 @@
   "portal": "bienesonline",
   "operacion": "alquiler",
   "url_busqueda": "https://bienesonline.ai/es/search-properties?country=Venezuela&search=propiedades+en+alquiler+miranda",
-  "scrapeado_en": "2026-12-22T13:43:51.284Z",
+  "scrapeado_en": "2026-12-22T22:51:49.069Z",
   "total": 100,
   "anuncios": [
     {
@@ -700,17 +700,6 @@
       "ubicacion": "Guarenas, Miranda"
     },
     {
-      "titulo": "apartamento en alquiler en campo alegre tlf  04242129768 rolando rodriguez codg 27-7297",
-      "enlace": "https://bienesonline.ai/es/venezuela/chacao/propiedad/136076-apartamento-en-alquiler-en-campo-alegre-tlf-04242129768-rolando-rodriguez-codg-27-7297",
-      "precio_texto": "USD 2.700",
-      "habitaciones": 2,
-      "banos": 2,
-      "metros_cuadrados": 109,
-      "tipo": "Apartamento",
-      "operacion_detectada": "Alquiler",
-      "ubicacion": "Chacao, Miranda"
-    },
-    {
       "titulo": "apartamento en alquiler boleita norte tlf 04242129768 rolando rodriguez codg 27-4128",
       "enlace": "https://bienesonline.ai/es/venezuela/leoncio-martinez/propiedad/127443-apartamento-en-alquiler-boleita-norte-tlf-04242129768-rolando-rodriguez-codg-27-4128",
       "precio_texto": "USD 1.300",
@@ -720,6 +709,17 @@
       "tipo": "Apartamento",
       "operacion_detectada": "Alquiler",
       "ubicacion": "Leoncio Martínez, Miranda"
+    },
+    {
+      "titulo": "apartamento en alquiler en campo alegre tlf  04242129768 rolando rodriguez codg 27-7297",
+      "enlace": "https://bienesonline.ai/es/venezuela/chacao/propiedad/136076-apartamento-en-alquiler-en-campo-alegre-tlf-04242129768-rolando-rodriguez-codg-27-7297",
+      "precio_texto": "USD 2.700",
+      "habitaciones": 2,
+      "banos": 2,
+      "metros_cuadrados": 109,
+      "tipo": "Apartamento",
+      "operacion_detectada": "Alquiler",
+      "ubicacion": "Chacao, Miranda"
     },
     {
       "titulo": "casa en alquiler en santa Gertrudis tlf 04242129768 rolando rodriguez codg 27-4365",

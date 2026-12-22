@@ -3,7 +3,7 @@
   "portal": "bienesonline",
   "operacion": "venta",
   "url_busqueda": "https://bienesonline.ai/es/search-properties?country=Venezuela&search=propiedades+en+venta+distrito+capital",
-  "scrapeado_en": "2026-12-22T13:43:52.296Z",
+  "scrapeado_en": "2026-12-22T22:51:50.334Z",
   "total": 100,
   "anuncios": [
     {
@@ -238,17 +238,6 @@
       "ubicacion": "Caracas, Distrito Capital"
     },
     {
-      "titulo": "Apartamento en Venta Lomas de Prado del este G. 04143054662",
-      "enlace": "https://bienesonline.ai/es/venezuela/caracas/propiedad/98747-apartamento-en-venta-lomas-de-prado-del-este-g-04143054662",
-      "precio_texto": "USD 145.000",
-      "habitaciones": 2,
-      "banos": 2,
-      "metros_cuadrados": 111,
-      "tipo": "Apartamento",
-      "operacion_detectada": "Venta",
-      "ubicacion": "Caracas, Distrito Capital"
-    },
-    {
       "titulo": "casa en venta en alto prado tlf 04242129768 rolando rodriguez",
       "enlace": "https://bienesonline.ai/es/venezuela/caracas/propiedad/79435-casa-en-venta-en-alto-prado-tlf-04242129768-rolando-rodriguez",
       "precio_texto": "USD 390.000",
@@ -256,6 +245,17 @@
       "banos": 4,
       "metros_cuadrados": 254,
       "tipo": "Casa",
+      "operacion_detectada": "Venta",
+      "ubicacion": "Caracas, Distrito Capital"
+    },
+    {
+      "titulo": "Apartamento en Venta Lomas de Prado del este G. 04143054662",
+      "enlace": "https://bienesonline.ai/es/venezuela/caracas/propiedad/98747-apartamento-en-venta-lomas-de-prado-del-este-g-04143054662",
+      "precio_texto": "USD 145.000",
+      "habitaciones": 2,
+      "banos": 2,
+      "metros_cuadrados": 111,
+      "tipo": "Apartamento",
       "operacion_detectada": "Venta",
       "ubicacion": "Caracas, Distrito Capital"
     },
@@ -348,23 +348,23 @@
       "ubicacion": "Caracas, Distrito Capital"
     },
     {
-      "titulo": "Casa en Venta en Alto Prado  25-22467Zoraida Sánchez +58 4143653415",
-      "enlace": "https://bienesonline.ai/es/venezuela/caracas/propiedad/34166-casa-en-venta-en-alto-prado-25-22467zoraida-sanchez-58-4143653415",
-      "precio_texto": "USD 295.000",
-      "habitaciones": 4,
-      "banos": 3,
-      "metros_cuadrados": 375,
-      "tipo": "Casa",
-      "operacion_detectada": "Venta",
-      "ubicacion": "Caracas, Distrito Capital"
-    },
-    {
       "titulo": "Venta de Casa en Prados del Este MLS #26-4475 Mirian Navarro",
       "enlace": "https://bienesonline.ai/es/venezuela/caracas/propiedad/87160-venta-de-casa-en-prados-del-este-mls-26-4475-mirian-navarro",
       "precio_texto": "USD 276.000",
       "habitaciones": 4,
       "banos": 5,
       "metros_cuadrados": 300,
+      "tipo": "Casa",
+      "operacion_detectada": "Venta",
+      "ubicacion": "Caracas, Distrito Capital"
+    },
+    {
+      "titulo": "Casa en Venta en Alto Prado  25-22467Zoraida Sánchez +58 4143653415",
+      "enlace": "https://bienesonline.ai/es/venezuela/caracas/propiedad/34166-casa-en-venta-en-alto-prado-25-22467zoraida-sanchez-58-4143653415",
+      "precio_texto": "USD 295.000",
+      "habitaciones": 4,
+      "banos": 3,
+      "metros_cuadrados": 375,
       "tipo": "Casa",
       "operacion_detectada": "Venta",
       "ubicacion": "Caracas, Distrito Capital"
@@ -546,23 +546,23 @@
       "ubicacion": "Caracas, Distrito Capital"
     },
     {
-      "titulo": "Apartamento en venta en Manzanares",
-      "enlace": "https://bienesonline.ai/es/venezuela/caracas/propiedad/66550-apartamento-en-venta-en-manzanares",
-      "precio_texto": "USD 150.000",
-      "habitaciones": 2,
-      "banos": 2,
-      "metros_cuadrados": 90,
-      "tipo": "Apartamento",
-      "operacion_detectada": "Venta",
-      "ubicacion": "Caracas, Distrito Capital"
-    },
-    {
       "titulo": "Apartamento en Venta Prado Humboldt G. 04143054662 / 04143247646",
       "enlace": "https://bienesonline.ai/es/venezuela/caracas/propiedad/78179-apartamento-en-venta-prado-humboldt-g-04143054662-04143247646",
       "precio_texto": "USD 100.000",
       "habitaciones": 2,
       "banos": 1,
       "metros_cuadrados": 75,
+      "tipo": "Apartamento",
+      "operacion_detectada": "Venta",
+      "ubicacion": "Caracas, Distrito Capital"
+    },
+    {
+      "titulo": "Apartamento en venta en Manzanares",
+      "enlace": "https://bienesonline.ai/es/venezuela/caracas/propiedad/66550-apartamento-en-venta-en-manzanares",
+      "precio_texto": "USD 150.000",
+      "habitaciones": 2,
+      "banos": 2,
+      "metros_cuadrados": 90,
       "tipo": "Apartamento",
       "operacion_detectada": "Venta",
       "ubicacion": "Caracas, Distrito Capital"
@@ -590,17 +590,6 @@
       "ubicacion": "Caracas, Distrito Capital"
     },
     {
-      "titulo": "Apartamento venta San Martin. Cod: 26-17347 Carla Mora 0412-5885892",
-      "enlace": "https://bienesonline.ai/es/venezuela/caracas/propiedad/62870-apartamento-venta-san-martin-cod-26-17347-carla-mora-0412-5885892",
-      "precio_texto": "USD 79.000",
-      "habitaciones": 4,
-      "banos": 3,
-      "metros_cuadrados": 129,
-      "tipo": "Apartamento",
-      "operacion_detectada": "venta",
-      "ubicacion": "Caracas, Distrito Capital"
-    },
-    {
       "titulo": "Venta de Casa en Las Palmas MLS #27-3895 Mirian Navarro +58 414 924 0379",
       "enlace": "https://bienesonline.ai/es/venezuela/caracas/propiedad/127903-venta-de-casa-en-las-palmas-mls-27-3895-mirian-navarro-58-414-924-0379",
       "precio_texto": "USD 340.001",
@@ -609,6 +598,17 @@
       "metros_cuadrados": 601,
       "tipo": "Casa",
       "operacion_detectada": "Venta",
+      "ubicacion": "Caracas, Distrito Capital"
+    },
+    {
+      "titulo": "Apartamento venta San Martin. Cod: 26-17347 Carla Mora 0412-5885892",
+      "enlace": "https://bienesonline.ai/es/venezuela/caracas/propiedad/62870-apartamento-venta-san-martin-cod-26-17347-carla-mora-0412-5885892",
+      "precio_texto": "USD 79.000",
+      "habitaciones": 4,
+      "banos": 3,
+      "metros_cuadrados": 129,
+      "tipo": "Apartamento",
+      "operacion_detectada": "venta",
       "ubicacion": "Caracas, Distrito Capital"
     },
     {
@@ -678,17 +678,6 @@
       "ubicacion": "Caracas, Distrito Capital"
     },
     {
-      "titulo": "apartamento en venta la castellana tlf  b04242129768 rolando rodríguez",
-      "enlace": "https://bienesonline.ai/es/venezuela/caracas/propiedad/86882-apartamento-en-venta-la-castellana-tlf-b04242129768-rolando-rodriguez",
-      "precio_texto": "USD 450.000",
-      "habitaciones": null,
-      "banos": null,
-      "metros_cuadrados": null,
-      "tipo": "Apartamento",
-      "operacion_detectada": "Venta",
-      "ubicacion": "Caracas, Distrito Capital"
-    },
-    {
       "titulo": "Propiedad en Construcción a la Venta, en Santa Rosa de Lima, Caracas Venezuela Flex 26-17498",
       "enlace": "https://bienesonline.ai/es/venezuela/caracas/propiedad/66894-propiedad-en-construccion-a-la-venta-en-santa-rosa-de-lima-caracas-venezuela-flex-26-17498",
       "precio_texto": "USD 180.000",
@@ -696,6 +685,17 @@
       "banos": 4,
       "metros_cuadrados": 1,
       "tipo": "Casa",
+      "operacion_detectada": "Venta",
+      "ubicacion": "Caracas, Distrito Capital"
+    },
+    {
+      "titulo": "apartamento en venta la castellana tlf  b04242129768 rolando rodríguez",
+      "enlace": "https://bienesonline.ai/es/venezuela/caracas/propiedad/86882-apartamento-en-venta-la-castellana-tlf-b04242129768-rolando-rodriguez",
+      "precio_texto": "USD 450.000",
+      "habitaciones": null,
+      "banos": null,
+      "metros_cuadrados": null,
+      "tipo": "Apartamento",
       "operacion_detectada": "Venta",
       "ubicacion": "Caracas, Distrito Capital"
     },
