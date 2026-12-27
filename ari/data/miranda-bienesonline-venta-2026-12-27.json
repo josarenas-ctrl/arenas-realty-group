@@ -3,8 +3,8 @@
   "portal": "bienesonline",
   "operacion": "venta",
   "url_busqueda": "https://bienesonline.ai/es/search-properties?country=Venezuela&search=propiedades+en+venta+miranda",
-  "scrapeado_en": "2026-12-27T04:59:28.190Z",
-  "total": 96,
+  "scrapeado_en": "2026-12-27T12:53:34.346Z",
+  "total": 95,
   "anuncios": [
     {
       "titulo": "CASA EN VENTA EN URB. CIUDAD MIRANDA CHARALLAVE API 6384",
@@ -93,17 +93,6 @@
       "tipo": "Terreno",
       "operacion_detectada": "Venta",
       "ubicacion": "Río Chico, Miranda"
-    },
-    {
-      "titulo": "casa en venta en nueva casarapa tlf 04242129768 rolando rodriguez",
-      "enlace": "https://bienesonline.ai/es/venezuela/guarenas/propiedad/79511-casa-en-venta-en-nueva-casarapa-tlf-04242129768-rolando-rodriguez",
-      "precio_texto": "USD 55.000",
-      "habitaciones": 3,
-      "banos": 3,
-      "metros_cuadrados": 109,
-      "tipo": "Casa",
-      "operacion_detectada": "Venta",
-      "ubicacion": "Guarenas, Miranda"
     },
     {
       "titulo": "APARTAMENTO VENTA GUATIRE MIRANDA API 6458",
@@ -249,6 +238,17 @@
       "ubicacion": "San Antonio de Los Altos, Miranda"
     },
     {
+      "titulo": "casa en venta en nueva casarapa conj casa blanca tlf 04242129768 rolando rodriguez codg 27-9526",
+      "enlace": "https://bienesonline.ai/es/venezuela/guarenas/propiedad/144946-casa-en-venta-en-nueva-casarapa-conj-casa-blanca-tlf-04242129768-rolando-rodriguez-codg-27-9526",
+      "precio_texto": "USD 68.000",
+      "habitaciones": 3,
+      "banos": 3,
+      "metros_cuadrados": 103,
+      "tipo": "Casa",
+      "operacion_detectada": "Venta",
+      "ubicacion": "Guarenas, Miranda"
+    },
+    {
       "titulo": "casa venta california sur  tlf 04242129768 rolando rodriguez",
       "enlace": "https://bienesonline.ai/es/venezuela/sucre/propiedad/33916-casa-venta-california-sur-tlf-04242129768-rolando-rodriguez",
       "precio_texto": "USD 129.000",
@@ -328,13 +328,13 @@
     {
       "titulo": "edificio en venta las mercedes tlf  04242129768 rolando rodriguez codg 27-5245",
       "enlace": "https://bienesonline.ai/es/venezuela/baruta/propiedad/129770-edificio-en-venta-las-mercedes-tlf-04242129768-rolando-rodriguez-codg-27-5245",
-      "precio_texto": "USD 1.950.000",
-      "habitaciones": 7,
-      "banos": 8,
-      "metros_cuadrados": 1562,
-      "tipo": "Casa",
+      "precio_texto": "USD 89.000",
+      "habitaciones": 3,
+      "banos": 3,
+      "metros_cuadrados": 103,
+      "tipo": "Apartamento",
       "operacion_detectada": "Venta",
-      "ubicacion": "Baruta, Miranda"
+      "ubicacion": "San Antonio de Los Altos, Miranda"
     },
     {
       "titulo": "casa en venta puerto encantado tlf  04242129768 rolando rodriguez codg 27-8381",
@@ -588,17 +588,6 @@
       "tipo": "Terreno",
       "operacion_detectada": "Venta",
       "ubicacion": "San Antonio de Los Altos, Miranda"
-    },
-    {
-      "titulo": "casa en venta nueva casarapa tlf 04242129768 rolando rodriguez",
-      "enlace": "https://bienesonline.ai/es/venezuela/guarenas/propiedad/79555-casa-en-venta-nueva-casarapa-tlf-04242129768-rolando-rodriguez",
-      "precio_texto": "USD 105.000",
-      "habitaciones": 4,
-      "banos": 5,
-      "metros_cuadrados": 180,
-      "tipo": "Casa",
-      "operacion_detectada": "Venta",
-      "ubicacion": "Guarenas, Miranda"
     },
     {
       "titulo": "casa en venta lass esmeraldas tllf 04242129768 rolando rodríguez",
