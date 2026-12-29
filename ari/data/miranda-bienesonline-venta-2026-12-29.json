@@ -3,7 +3,7 @@
   "portal": "bienesonline",
   "operacion": "venta",
   "url_busqueda": "https://bienesonline.ai/es/search-properties?country=Venezuela&search=propiedades+en+venta+miranda",
-  "scrapeado_en": "2026-12-29T01:37:25.108Z",
+  "scrapeado_en": "2026-12-29T14:45:50.905Z",
   "total": 95,
   "anuncios": [
     {
@@ -271,17 +271,6 @@
       "ubicacion": "Guatire, Miranda"
     },
     {
-      "titulo": "Bello y Cómodo Apartamento En Venta San Antonio de Los Altos, Conjunto Residencial con Estricta Vigi...",
-      "enlace": "https://bienesonline.ai/es/venezuela/san-antonio-de-los-altos/propiedad/52672-bello-y-comodo-apartamento-en-venta-san-antonio-de-los-altos-conjunto-residencial-con-estricta-vigilancia-privada",
-      "precio_texto": "USD 125.000",
-      "habitaciones": 3,
-      "banos": 4,
-      "metros_cuadrados": 149,
-      "tipo": "Apartamento",
-      "operacion_detectada": "Venta",
-      "ubicacion": "San Antonio de Los Altos, Miranda"
-    },
-    {
       "titulo": "apartamento en venta las mercedes tlf 04242129768 rolando rodriguez codg 27-9819",
       "enlace": "https://bienesonline.ai/es/venezuela/baruta/propiedad/144635-apartamento-en-venta-las-mercedes-tlf-04242129768-rolando-rodriguez-codg-27-9819",
       "precio_texto": "USD 650.000",
@@ -291,6 +280,17 @@
       "tipo": "Apartamento",
       "operacion_detectada": "Venta",
       "ubicacion": "Baruta, Miranda"
+    },
+    {
+      "titulo": "Bello y Cómodo Apartamento En Venta San Antonio de Los Altos, Conjunto Residencial con Estricta Vigi...",
+      "enlace": "https://bienesonline.ai/es/venezuela/san-antonio-de-los-altos/propiedad/52672-bello-y-comodo-apartamento-en-venta-san-antonio-de-los-altos-conjunto-residencial-con-estricta-vigilancia-privada",
+      "precio_texto": "USD 125.000",
+      "habitaciones": 3,
+      "banos": 4,
+      "metros_cuadrados": 149,
+      "tipo": "Apartamento",
+      "operacion_detectada": "Venta",
+      "ubicacion": "San Antonio de Los Altos, Miranda"
     },
     {
       "titulo": "apartamento en venta en nueva casarapa en Camino Real tlf  04242129768 rolando rodriguez codg 27-887...",
